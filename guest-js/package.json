@@ -1,0 +1,27 @@
+{
+  "name": "tauri-plugin-network-switch-api",
+  "version": "0.1.0",
+  "description": "Guest JS bindings for tauri-plugin-network-switch",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "peerDependencies": {
+    "@tauri-apps/api": "^2.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  },
+  "keywords": [
+    "tauri",
+    "plugin",
+    "wifi",
+    "network"
+  ],
+  "license": "MIT"
+}

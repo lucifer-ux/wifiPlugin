@@ -1,0 +1,13 @@
+[package]
+name = "tauri-plugin-network-switch"
+version = "0.1.0"
+edition = "2021"
+description = "Cross-platform Wi-Fi scan and switch plugin for Tauri (Windows + macOS)"
+license = "MIT"
+readme = "README.md"
+keywords = ["tauri", "plugin", "wifi", "network", "windows", "macos"]
+categories = ["network-programming"]
+
+[dependencies]
+tauri = { version = "2" }
+serde = { version = "1", features = ["derive"] }
