@@ -5,7 +5,7 @@ edition = "2021"
 description = "Cross-platform Wi-Fi scan and switch plugin for Tauri (Windows + macOS)"
 license = "MIT"
 readme = "README.md"
-keywords = ["tauri", "plugin", "wifi", "network", "windows", "macos"]
+keywords = ["tauri", "plugin", "wifi", "network", "cross-platform"]
 categories = ["network-programming"]
 
 [dependencies]
